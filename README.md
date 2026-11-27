@@ -16,7 +16,7 @@
 
 ## 🚀 Run Locally
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/VayuMitra-AI.git
+git clone (https://github.com/Deeksha302/-VayuMitra-AI-Urban-Air-Quality-Assistant.git)
 cd VayuMitra-AI
 pip install -r requirements.txt
 streamlit run app.py
